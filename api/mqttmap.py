@@ -538,6 +538,21 @@ SOLIXMQTTMAP = {
             },
         },
     },
+    # C300 AC
+    "A1722": {
+        "0057": TRIGGER_0057,
+        "0405": {
+            "topic": "param_info",
+            "a4": {"name": "runtime_remaining", "factor": 0.1},
+            # USB and DC power monitoring fields
+            "a7": {"name": "usbc_1_power"},  # USB-C port 1 output power
+            "a8": {"name": "usbc_2_power"},  # USB-C port 2 output power
+            "a9": {"name": "usbc_3_power"},  # USB-C port 1 output power
+            "aa": {"name": "usba_power"},  # USB-A port 2 output power
+
+            "ac": {"name": "dc_input_power"},  # DC input power (solar/car charging)
+        }
+    },
     # PPS C1000(X) + B1000 Extension
     "A1761": {
         "0057": TRIGGER_0057,
